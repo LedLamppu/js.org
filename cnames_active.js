@@ -1882,6 +1882,7 @@ var cnames_active = {
   "lf": "lf112.github.io",
   "lgs": "lgsturkiye.github.io/lgs",
   "li": "mattsimmons1.github.io/li",
+  "LibCheese": "ledlamppu.github.io/LibCheese",
   "libcord": "tovade.github.io/libcord",
   "libcurl": "libcurl.pages.dev",
   "liberaui": "gioelevalori.github.io/liberaui",
